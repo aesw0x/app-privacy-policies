@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy, Health Connect disclosures, and data-deletion instructions for zqon.">
+  <meta name="robots" content="index, follow">
+  <title>zqon — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f5f7fb;
+      --surface: #ffffff;
+      --text: #172033;
+      --muted: #5d687d;
+      --border: #dce2ec;
+      --accent: #3159c9;
+      --notice: #eef3ff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -80px;
+      padding: 10px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      z-index: 2;
+    }
+    .skip-link:focus { top: 16px; }
+    header { border-bottom: 1px solid var(--border); background: var(--surface); }
+    .header-inner, main, footer { width: min(100% - 40px, 820px); margin-inline: auto; }
+    .header-inner { padding: 28px 0 24px; }
+    .brand { margin: 0 0 6px; font-size: 13px; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+    h1 { margin: 0; font-size: clamp(30px, 6vw, 44px); line-height: 1.15; letter-spacing: -.035em; }
+    .effective { margin: 10px 0 0; color: var(--muted); font-size: 14px; }
+    main { padding: 34px 0 56px; }
+    p { margin: 0 0 16px; }
+    .notice {
+      margin: 26px 0 34px;
+      padding: 22px 24px;
+      background: var(--notice);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+    .notice h2 { margin-top: 0; }
+    section { margin-top: 34px; }
+    h2 { margin: 0 0 14px; font-size: 23px; line-height: 1.25; letter-spacing: -.02em; }
+    h3 { margin: 22px 0 8px; font-size: 17px; }
+    ul, ol { margin: 0 0 18px; padding-left: 24px; }
+    li { margin: 8px 0; }
+    code {
+      padding: 2px 6px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface);
+      font: .9em ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+    footer { padding: 24px 0 36px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #0b0e14;
+        --surface: #141923;
+        --text: #edf1f8;
+        --muted: #aab4c7;
+        --border: #293243;
+        --accent: #9db3ff;
+        --notice: #171f33;
+      }
+    }
+    @media (max-width: 520px) {
+      .header-inner, main, footer { width: min(100% - 28px, 820px); }
+      .notice { padding: 18px; border-radius: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to policy</a>
+  <header>
+    <div class="header-inner">
+      <p class="brand">zqon</p>
+      <h1>Privacy Policy</h1>
+      <p class="effective">Effective 24 December 2026 · Applies to <code>com.aeswox.zqon</code></p>
+    </div>
+  </header>
+  <main id="content">
+    <p>zqon is an offline-first workout, nutrition, hydration, sleep, and mindfulness tracker. This policy applies to both the Google Play build and the GitHub-distributed APK.</p>
+
+    <aside class="notice" aria-labelledby="short-version">
+      <h2 id="short-version">The short version</h2>
+      <p>The developer operates <strong>no server</strong> and requires <strong>no account</strong>. zqon contains <strong>no ads, analytics, crash-reporting SDKs, or behavioral tracking</strong>. Your workouts, meals, hydration, sleep logs, body metrics, and preferences stay locally on your device.</p>
+    </aside>
+
+    <section aria-labelledby="not-medical">
+      <h2 id="not-medical">General fitness &amp; wellness notice</h2>
+      <p>zqon is a general fitness and wellness tracking tool, <strong>not a medical device</strong>. It is not intended to diagnose, treat, cure, or prevent any disease or medical condition.</p>
+    </section>
+
+    <section aria-labelledby="on-device">
+      <h2 id="on-device">What stays on your device</h2>
+      <ul>
+        <li><strong>Profile &amp; fitness logs.</strong> Your name, birthday, height, weight, goals, workout routines, exercise history, food logs, water intake, sleep logs, and meditation sessions are stored privately on your device.</li>
+        <li><strong>Local backups.</strong> If you export a backup file, it is saved only where you choose. Android cloud backup is disabled so your local health and fitness logs are not automatically uploaded.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="health-connect">
+      <h2 id="health-connect">Google Health Connect</h2>
+      <p>Health Connect integration is <strong>optional</strong> and requires your explicit permission. You can toggle read/write sync in zqon Settings or revoke permissions at any time in Android Health Connect settings.</p>
+      <ul>
+        <li><strong>Data read (with your permission):</strong> daily steps, sleep sessions and stages, body weight, and optional wearable metrics (VO2 max and resting heart rate) to display unified daily activity and recovery stats.</li>
+        <li><strong>Data written (with your permission):</strong> completed workout sessions, active calories burned, logged nutrition/hydration, and weight entries.</li>
+        <li><strong>Strict limited use:</strong> Health Connect data is used solely to provide fitness tracking features inside zqon. It is never uploaded to developer servers, sold, or used for advertising, marketing, or profiling.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="network">
+      <h2 id="network">What leaves your device, and to whom</h2>
+      <ul>
+        <li><strong>Open Food Facts (optional).</strong> When you tap <em>Search Online</em> or scan a packaged food barcode, zqon sends the search query or barcode to <a href="https://world.openfoodfacts.org/terms-of-use" rel="noreferrer">Open Food Facts</a> to fetch nutrition facts. No name, account, or device identifier is included.</li>
+        <li><strong>Google Play Services Code Scanner (optional).</strong> Barcode scanning uses Google Play Services ML Kit Code Scanner on-device to decode barcodes without requiring camera permission inside zqon.</li>
+        <li><strong>GitHub — APK build only.</strong> The GitHub-distributed build checks GitHub’s public Releases API for new versions and downloads an APK only if you choose to update. The Google Play build contains no updater; Google Play delivers updates.</li>
+      </ul>
+      <p>No personal health or fitness data is ever sent to the developer or sold to third parties.</p>
+    </section>
+
+    <section aria-labelledby="permissions">
+      <h2 id="permissions">Permissions and why they exist</h2>
+      <ul>
+        <li><strong>Physical activity (<code>ACTIVITY_RECOGNITION</code>):</strong> optional, used to read your device's built-in step counter.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> optional, used for workout, hydration, and wind-down reminders you enable.</li>
+        <li><strong>Vibrate (<code>VIBRATE</code>):</strong> for workout timer and breathing cues.</li>
+        <li><strong>Internet (<code>INTERNET</code>):</strong> for optional Open Food Facts food lookups (and GitHub release checks in the APK build).</li>
+        <li><strong>Install packages — APK build only:</strong> to hand a downloaded update to Android’s installer when you tap Update. Absent from the Google Play build.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="deletion">
+      <h2 id="deletion">Deleting your data</h2>
+      <ol>
+        <li>In zqon, open <strong>Settings → Reset Local Data</strong> to erase all locally stored workouts, nutrition, and profile data immediately.</li>
+        <li>Or open <strong>Android Settings → Apps → zqon → Storage → Clear storage</strong>, or uninstall zqon.</li>
+        <li>To remove data previously written to Health Connect, open <strong>Android Settings → Health Connect → App permissions → zqon</strong> or delete entries in Health Connect.</li>
+      </ol>
+      <p>Because the developer stores no copy of your data on any server, there is no server-side account or remote data to request deletion for.</p>
+    </section>
+
+    <section aria-labelledby="children">
+      <h2 id="children">Children</h2>
+      <p>zqon is not directed to children under 13 (or the applicable age of digital consent in your region) and does not knowingly collect personal data from children.</p>
+    </section>
+
+    <section aria-labelledby="changes-contact">
+      <h2 id="changes-contact">Changes and contact</h2>
+      <p>If this policy changes, the updated version will be published at this URL with a new effective date.</p>
+      <p>For privacy questions or requests, <a href="https://github.com/aesw0x/app-privacy-policies/issues" rel="noreferrer">open an issue in the public privacy-policy repository</a>. Do not include personal health logs or private files in a public issue.</p>
+    </section>
+  </main>
+  <footer>
+    zqon · Privacy policy for the Android app <code>com.aeswox.zqon</code>
+  </footer>
+</body>
+</html>
